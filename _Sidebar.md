@@ -1,4 +1,4 @@
-  * [Getting Started](Getting Started)
+  * [Home](Home)
   * [Downloads](Downloads)
   * [Documentation](Documentation)
     * [Control File Interface](Control File Interface)
