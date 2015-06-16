@@ -22,7 +22,7 @@ StokesDT is a parallel toolkit for performing large-scale Brownian and Stokesian
 
 
 <br>
-<h2><a href='GettingStarted'>Getting Started</a></h2>
+<h2><a href='Getting Started'>Getting Started</a></h2>
 <h2><a href='Downloads'>Downloads</a></h2>
 <h2><a href='Documentation'>Documentation</a></h2>
 <h2><a href='Changelog'>Changelog</a></h2>
