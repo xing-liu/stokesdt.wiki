@@ -1,5 +1,3 @@
-<img src='http://www.cc.gatech.edu/~xliu66/stokesdt/logo.png' alt='Logo' />
-
 ## Installation ##
 
 StokesDT runs on x86 based Linux systems with Pentium 4 or more recent processors. To build the source code, StokesDT requires Intel C++ compiler version 13.0 or greater and MKL version 11.0 or greater. It also requires installing the latest Maltab and the Mex compiler if the user wants to use the Matlab interface.
