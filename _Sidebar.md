@@ -1,4 +1,3 @@
-  * [Home](Home)
   * [Getting Started](Getting Started)
   * [Downloads](Downloads)
   * [Documentation](Documentation)
