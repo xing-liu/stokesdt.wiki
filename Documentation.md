@@ -1,7 +1,7 @@
-[Getting Started](GettingStarted)
+[Getting Started](Getting Started)
 
-[Control File Interface](ControlFile)
+[Control File Interface](Control File Interface)
 
-[API Reference](API)
+[API Reference](API Reference)
 
-[Matlab Interface](MexInterface)
+[Matlab Interface](Matlab Interface)
