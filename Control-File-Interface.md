@@ -11,8 +11,8 @@ The keywords are defined as follows:
 |**Keyword** | **Type** | **Description** | **Value**|
 |:-----------|:---------|:----------------|:---------|
 |delta-t     |float     |the length of time steps|default:0.001|
-|mob-method  |string    |the method for computing mobility matrices|<ewald &#124; spme>,default:ewald|
-|brownian-method|string    |the method for computing Brownian displacements|<lanczos &#124; cholesky &#124; random>,default:cholesky|
+|mob-method  |string    |the method for computing mobility matrices| &lt;ewald &#124; spme&gt;, default:ewald|
+|brownian-method|string    |the method for computing Brownian displacements| &lt;lanczos &#124; cholesky&gt;, default:cholesky|
 |traj-startstep|integer   |the first frame at which outputs trajectories|default:0 |
 |traj-interval|integer   |the interval of outputting trajectories|default:-1(not output trajectories)|
 |mob-interval|integer   |the interval for computing mobility matrices|default:100|
